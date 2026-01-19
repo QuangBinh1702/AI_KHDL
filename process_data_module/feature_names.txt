@@ -1,0 +1,27 @@
+# FEATURES LIST
+# Total: 19 features
+# Genre (target) is the last column
+
+# ENCODING:
+#   - author/publisher/supplier/cover: LabelEncoder
+#   - Numeric features: StandardScaler
+
+ 1. [NUM] original_price
+ 2. [CAT] author
+ 3. [CAT] publisher
+ 4. [CAT] supplier
+ 5. [NUM] pages
+ 6. [CAT] cover
+ 7. [NUM] publish_year
+ 8. [NUM] weight
+ 9. [NUM] size_height
+10. [NUM] size_width
+11. [NUM] size_thickness
+12. [NUM] surface_area
+13. [NUM] volume
+14. [NUM] aspect_ratio
+15. [NUM] price_per_page
+16. [NUM] log_price_per_page
+17. [NUM] weight_per_page
+18. [NUM] price_to_weight
+19. [NUM] book_age

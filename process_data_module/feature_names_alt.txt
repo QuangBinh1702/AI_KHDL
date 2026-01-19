@@ -1,0 +1,31 @@
+# FEATURES LIST (ALTERNATE ENCODING)
+# Total: 21 features
+# Genre (target) is the last column
+
+# ENCODING STRATEGY:
+#   - cover -> One-Hot (3 binary columns)
+#   - author/publisher/supplier -> Frequency Encoding (__freq suffix)
+#   - Frequency columns are SCALED
+#   - One-hot columns are NOT scaled
+
+ 1. [NM] original_price
+ 2. [NM] pages
+ 3. [NM] publish_year
+ 4. [NM] weight
+ 5. [NM] size_height
+ 6. [NM] size_width
+ 7. [NM] size_thickness
+ 8. [NM] surface_area
+ 9. [NM] volume
+10. [NM] aspect_ratio
+11. [NM] price_per_page
+12. [NM] log_price_per_page
+13. [NM] weight_per_page
+14. [NM] price_to_weight
+15. [NM] book_age
+16. [FQ] author__freq
+17. [FQ] publisher__freq
+18. [FQ] supplier__freq
+19. [OH] cover_bìa cứng
+20. [OH] cover_bìa mềm
+21. [OH] cover_other
